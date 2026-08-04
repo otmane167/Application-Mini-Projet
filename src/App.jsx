@@ -5,7 +5,7 @@ import Topbar from "./components/Topbar";
 import ToastStack from "./components/ToastStack";
 import Home from "./pages/Home";
 import Users from "./pages/Users";
-
+import { SEED_USERS } from "./data/seedUsers";
 const STORAGE_KEY = "roster.users";
 const THEME_KEY = "roster.theme";
 
